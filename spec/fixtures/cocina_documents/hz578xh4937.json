@@ -1,0 +1,839 @@
+{
+  "cocinaVersion": "0.133.0",
+  "type": "https://cocina.sul.stanford.edu/models/geo",
+  "externalIdentifier": "druid:hz578xh4937",
+  "version": 7,
+  "access": {
+    "view": "world",
+    "download": "world",
+    "controlledDigitalLending": false,
+    "copyright": "This work is in the Public Domain, meaning that it is not subject to copyright.",
+    "useAndReproductionStatement": "This item is in the public domain.  There are no restrictions on use."
+  },
+  "administrative": {
+    "hasAdminPolicy": "druid:bz466cq3451"
+  },
+  "description": {
+    "title": [
+      {
+        "value": "Aerial photographs of the Carquinez Strait and Pittsburg areas, Calif."
+      }
+    ],
+    "contributor": [
+      {
+        "name": [
+          {
+            "value": "Stanford Geospatial Center"
+          }
+        ],
+        "type": "organization",
+        "role": [
+          {
+            "value": "creator",
+            "source": {
+              "code": "marcrelator"
+            }
+          }
+        ]
+      }
+    ],
+    "event": [
+      {
+        "date": [
+          {
+            "value": "2026",
+            "type": "publication",
+            "status": "primary",
+            "encoding": {
+              "code": "w3cdtf"
+            }
+          }
+        ],
+        "contributor": [
+          {
+            "name": [
+              {
+                "value": "Stanford Digital Repository"
+              }
+            ],
+            "type": "organization",
+            "role": [
+              {
+                "value": "publisher",
+                "code": "pbl",
+                "uri": "http://id.loc.gov/vocabulary/relators/pbl",
+                "source": {
+                  "code": "marcrelator",
+                  "uri": "http://id.loc.gov/vocabulary/relators/"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "form": [
+      {
+        "value": "Geospatial data",
+        "type": "genre",
+        "uri": "http://id.loc.gov/authorities/genreForms/gf2011026297",
+        "source": {
+          "code": "lcgft"
+        }
+      },
+      {
+        "value": "cartographic dataset",
+        "type": "genre",
+        "uri": "http://rdvocab.info/termList/RDAContentType/1001",
+        "source": {
+          "code": "rdacontent"
+        }
+      },
+      {
+        "value": "Dataset",
+        "type": "genre",
+        "source": {
+          "value": "local"
+        }
+      },
+      {
+        "value": "cartographic",
+        "type": "resource type",
+        "source": {
+          "value": "MODS resource types"
+        }
+      },
+      {
+        "value": "software, multimedia",
+        "type": "resource type",
+        "source": {
+          "value": "MODS resource types"
+        }
+      },
+      {
+        "value": "born digital",
+        "type": "digital origin",
+        "source": {
+          "value": "MODS digital origin terms"
+        }
+      },
+      {
+        "value": "Shapefile",
+        "type": "form"
+      },
+      {
+        "value": "EPSG::4326",
+        "type": "map projection"
+      }
+    ],
+    "geographic": [
+      {
+        "form": [
+          {
+            "value": "application/x-esri-shapefile",
+            "type": "media type",
+            "source": {
+              "value": "IANA media type terms"
+            }
+          },
+          {
+            "value": "Shapefile",
+            "type": "data format"
+          },
+          {
+            "value": "Dataset#Polygon",
+            "type": "type"
+          }
+        ],
+        "subject": [
+          {
+            "structuredValue": [
+              {
+                "value": "-122.273326",
+                "type": "west"
+              },
+              {
+                "value": "37.985164",
+                "type": "south"
+              },
+              {
+                "value": "-121.845034",
+                "type": "east"
+              },
+              {
+                "value": "38.12901",
+                "type": "north"
+              }
+            ],
+            "type": "bounding box coordinates",
+            "standard": {
+              "code": "EPSG:4326"
+            },
+            "encoding": {
+              "value": "decimal"
+            }
+          }
+        ]
+      }
+    ],
+    "language": [
+      {
+        "code": "eng",
+        "source": {
+          "code": "iso639-2b"
+        }
+      }
+    ],
+    "note": [
+      {
+        "value": "This is an index to the map series 'Aerial photographs of the Carquinez Strait and Pittsburg areas.' The maps were originally created by the George E. Russell in 1920. This layer provides an index map that can be used to locate individual aerial photographs.",
+        "type": "abstract",
+        "displayLabel": "Abstract"
+      }
+    ],
+    "subject": [
+      {
+        "value": "San Francisco Bay Area (Calif.)",
+        "type": "place",
+        "source": {
+          "code": "geonames",
+          "uri": "http://www.geonames.org/ontology#"
+        }
+      },
+      {
+        "value": "Contra Costa County (Calif.)",
+        "type": "place",
+        "uri": "http://sws.geonames.org/5339268/",
+        "source": {
+          "code": "geonames",
+          "uri": "http://www.geonames.org/ontology#"
+        }
+      },
+      {
+        "value": "Solano County (Calif.)",
+        "type": "place",
+        "uri": "http://sws.geonames.org/5396987/",
+        "source": {
+          "code": "geonames",
+          "uri": "http://www.geonames.org/ontology#"
+        }
+      },
+      {
+        "value": "Carquinez Strait (Calif.)",
+        "type": "place",
+        "source": {
+          "code": "geonames",
+          "uri": "http://www.geonames.org/ontology#"
+        }
+      },
+      {
+        "value": "Grids (Cartography)",
+        "type": "topic",
+        "source": {
+          "code": "lcsh",
+          "uri": "http://id.loc.gov/authorities/subjects.html"
+        }
+      },
+      {
+        "value": "Index maps",
+        "type": "topic",
+        "source": {
+          "code": "lcsh",
+          "uri": "http://id.loc.gov/authorities/subjects.html"
+        }
+      },
+      {
+        "value": "Aerial photographs",
+        "type": "topic",
+        "source": {
+          "code": "lcsh",
+          "uri": "http://id.loc.gov/authorities/subjects.html"
+        }
+      },
+      {
+        "value": "Boundaries",
+        "type": "topic",
+        "code": "boundaries",
+        "source": {
+          "code": "ISO19115TopicCategory",
+          "uri": "http://www.isotc211.org/2005/resources/Codelist/gmxCodelists.xml#MD_TopicCategoryCode"
+        }
+      },
+      {
+        "value": "1920",
+        "type": "time",
+        "encoding": {
+          "code": "w3cdtf"
+        }
+      },
+      {
+        "value": "W 122°25ʹ19ʺ--W 122°25ʹ11ʺ/N 37°42ʹ29ʺ--N 37°33ʹ11ʺ",
+        "type": "map coordinates"
+      }
+    ],
+    "access": {
+      "accessContact": [
+        {
+          "value": "brannerlibrary@stanford.edu",
+          "type": "email",
+          "displayLabel": "Contact"
+        }
+      ]
+    },
+    "adminMetadata": {
+      "contributor": [
+        {
+          "name": [
+            {
+              "value": "Stanford"
+            }
+          ]
+        }
+      ],
+      "event": [
+        {
+          "type": "creation",
+          "date": [
+            {
+              "value": "2026-03-26",
+              "encoding": {
+                "code": "w3cdtf"
+              }
+            }
+          ]
+        }
+      ],
+      "language": [
+        {
+          "code": "eng",
+          "source": {
+            "code": "iso639-2b"
+          }
+        }
+      ],
+      "identifier": [
+        {
+          "value": "edu.stanford.purl:hz578xh4937"
+        }
+      ]
+    },
+    "purl": "https://purl.stanford.edu/hz578xh4937"
+  },
+  "identification": {
+    "catalogLinks": [
+      {
+        "catalog": "folio",
+        "refresh": false,
+        "catalogRecordId": "a3785909",
+        "partLabel": "Air Photo Index",
+        "sortKey": "0000"
+      }
+    ],
+    "sourceId": "branner:msgc_centroids_3785909.shp"
+  },
+  "structural": {
+    "contains": [
+      {
+        "type": "https://cocina.sul.stanford.edu/models/resources/object",
+        "externalIdentifier": "hz578xh4937_1",
+        "label": "Data",
+        "version": 1,
+        "structural": {
+          "contains": [
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/70503ad6-6a52-4620-b99b-bcb2eb1ecec0",
+              "label": "Index_a3785909.shp",
+              "filename": "Index_a3785909.shp",
+              "size": 3772,
+              "version": 1,
+              "hasMimeType": "application/vnd.shp",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "19d8a62f548ffda1b500f9f0a9655a999f274a78"
+                },
+                {
+                  "type": "md5",
+                  "digest": "0865ba1b0713e8c9993483a879ff86bb"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/9832192e-5f5a-41ec-8f4b-81a205a451b7",
+              "label": "Index_a3785909.shx",
+              "filename": "Index_a3785909.shx",
+              "size": 316,
+              "version": 1,
+              "hasMimeType": "application/vnd.shx",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "643d3666c7729f89ee482b016ec26baecfb52e2e"
+                },
+                {
+                  "type": "md5",
+                  "digest": "0432939dd12b0153ead4ef6b02a53382"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/1bbba9a4-8eb9-4706-ab78-a801ed3c7e67",
+              "label": "Index_a3785909.dbf",
+              "filename": "Index_a3785909.dbf",
+              "size": 89782,
+              "version": 1,
+              "hasMimeType": "application/vnd.dbf",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "926ebd196180328ff12a5ccffaa14871a31cec7a"
+                },
+                {
+                  "type": "md5",
+                  "digest": "747b61020e9f6953ffd343bc6ebe8ea0"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/6b4ac895-e95b-4280-b10c-55f7acebb1e0",
+              "label": "Index_a3785909.sbn",
+              "filename": "Index_a3785909.sbn",
+              "size": 420,
+              "version": 1,
+              "hasMimeType": "application/octet-stream",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "2dc2bc75b10246387f0c0fd4d095e139aca5ff2e"
+                },
+                {
+                  "type": "md5",
+                  "digest": "ad89f4cb3d15afbadca439cc65e18e1a"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/e9a92404-28e5-4391-9ae6-9e38969db484",
+              "label": "Index_a3785909.sbx",
+              "filename": "Index_a3785909.sbx",
+              "size": 148,
+              "version": 1,
+              "hasMimeType": "application/octet-stream",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "db2e47c0ed4b90fee1d7845f81b08d994e45d778"
+                },
+                {
+                  "type": "md5",
+                  "digest": "321767752851c1b8265167b7bb64e350"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/e4e22248-0420-4fe0-851e-0a9dcd057613",
+              "label": "Index_a3785909.prj",
+              "filename": "Index_a3785909.prj",
+              "size": 145,
+              "version": 1,
+              "hasMimeType": "text/plain",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "86813d76269ab91b40ed3e67a86745bd933124e0"
+                },
+                {
+                  "type": "md5",
+                  "digest": "c742bee3d4edfc2948a2ad08de1790a5"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/85a9a179-0908-4cb5-87fb-3c580042fa8e",
+              "label": "Index_a3785909.cpg",
+              "filename": "Index_a3785909.cpg",
+              "size": 5,
+              "version": 1,
+              "hasMimeType": "text/plain",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "663b90c899fa25a111067be0c22ffc64dcf581c2"
+                },
+                {
+                  "type": "md5",
+                  "digest": "ae3b3df9970b49b6523e608759bc957d"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/5456ba45-fd1d-4ea6-a738-76639a2a2529",
+              "label": "index_map.geojson",
+              "filename": "index_map.geojson",
+              "size": 13219,
+              "version": 1,
+              "hasMimeType": "application/geo+json",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "224985c2cf7ca210a9003bb04af0cd260ff0afc5"
+                },
+                {
+                  "type": "md5",
+                  "digest": "2d8214fa35086d4a168b27c9c6a3c35c"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/4f72ce30-b022-40c0-b36a-1372d0aff030",
+              "label": "Index_a3785909.shp.xml",
+              "filename": "Index_a3785909.shp.xml",
+              "size": 24622,
+              "version": 1,
+              "hasMimeType": "application/xml",
+              "use": "master",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "bddcdfdfb1880d74a64adce6d5902cea836d1234"
+                },
+                {
+                  "type": "md5",
+                  "digest": "4160df507db02c4c00c0e8c0878f87c0"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": true,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/a7e6cc79-c3e5-4813-a6d5-93e077bc7cf0",
+              "label": "Index_a3785909-iso19139.xml",
+              "filename": "Index_a3785909-iso19139.xml",
+              "size": 22966,
+              "version": 1,
+              "hasMimeType": "application/xml",
+              "use": "derivative",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "e07daed8fc8c5790b20ceca39146c89e3ac70879"
+                },
+                {
+                  "type": "md5",
+                  "digest": "9a484c1be0d563759923b4209aaa40bd"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": false,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/e55568cf-3b63-40ab-96cf-cecc12eb7162",
+              "label": "Index_a3785909-iso19110.xml",
+              "filename": "Index_a3785909-iso19110.xml",
+              "size": 11553,
+              "version": 1,
+              "hasMimeType": "application/xml",
+              "use": "derivative",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "356706e9ec95de913e1e7db9a5e6159caef1c59a"
+                },
+                {
+                  "type": "md5",
+                  "digest": "466a1a2b83e8e5cde65a39bf55057175"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": false,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/8f430fca-261a-4056-b295-14be81e5e868",
+              "label": "Index_a3785909-fgdc.xml",
+              "filename": "Index_a3785909-fgdc.xml",
+              "size": 6157,
+              "version": 1,
+              "hasMimeType": "application/xml",
+              "use": "derivative",
+              "sdrGeneratedText": false,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "4e4800448b56429785ba40df7781746d2a31b42c"
+                },
+                {
+                  "type": "md5",
+                  "digest": "3c618045ca1fc1f39b2721f0f99b5d4e"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": false,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/bd79b885-e496-4414-8a33-94a20aaa773a",
+              "label": "Index_a3785909.jp2",
+              "filename": "Index_a3785909.jp2",
+              "size": 11709,
+              "version": 4,
+              "hasMimeType": "image/jp2",
+              "use": "thumbnail",
+              "sdrGeneratedText": true,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "85504d9eda91642416e76723c40bc17c3d0a4578"
+                },
+                {
+                  "type": "md5",
+                  "digest": "e9a424bc16099368c576a530af3faabc"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": false,
+                "shelve": true
+              },
+              "presentation": {
+                "height": 512,
+                "width": 512
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/3ba35962-9e7a-4f27-aea3-54e0177e9cff",
+              "label": "index_map.fgb",
+              "filename": "index_map.fgb",
+              "size": 12096,
+              "version": 4,
+              "hasMimeType": "application/vnd.fgb",
+              "use": "derivative",
+              "sdrGeneratedText": true,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "06b7dd5bb4d4cf7334b3ebd188690b5e06b90bcd"
+                },
+                {
+                  "type": "md5",
+                  "digest": "8384fdb0d9b23ac5e5061a9fc5722c4c"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": false,
+                "shelve": true
+              }
+            },
+            {
+              "type": "https://cocina.sul.stanford.edu/models/file",
+              "externalIdentifier": "https://cocina.sul.stanford.edu/file/91074ee8-2310-497a-9fe0-5df6887198ec",
+              "label": "index_map.pmtiles",
+              "filename": "index_map.pmtiles",
+              "size": 5340,
+              "version": 4,
+              "hasMimeType": "application/vnd.pmtiles",
+              "use": "derivative",
+              "sdrGeneratedText": true,
+              "correctedForAccessibility": false,
+              "hasMessageDigests": [
+                {
+                  "type": "sha1",
+                  "digest": "608b6fa2719bed4d6ff84b33247055a49500a135"
+                },
+                {
+                  "type": "md5",
+                  "digest": "6318016c88282c84c755156aaf0d20b5"
+                }
+              ],
+              "access": {
+                "view": "world",
+                "download": "world",
+                "controlledDigitalLending": false
+              },
+              "administrative": {
+                "publish": true,
+                "sdrPreserve": false,
+                "shelve": true
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "isMemberOf": [
+      "druid:jj024zb3273"
+    ]
+  },
+  "created": "2026-03-23T18:00:46.000+00:00",
+  "modified": "2026-12-12T03:49:12.000+00:00",
+  "lock": "druid:hz578xh4937=14=2",
+  "label": "Aerial photographs of the Carquinez Strait and Pittsburg areas, Calif. Air Photo Index"
+}

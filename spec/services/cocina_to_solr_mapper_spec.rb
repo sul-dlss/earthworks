@@ -169,6 +169,22 @@ RSpec.describe CocinaToSolrMapper do
     end
   end
 
+  context 'with a COG made from an aerial photo' do
+    let(:druid) { 'gb217dk2634' }
+
+    it 'has resource class of Imagery' do
+      expect(doc['gbl_resourceClass_sm']).to eq ['Imagery']
+    end
+
+    it 'has resource type of Aerial Photographs' do
+      expect(doc['gbl_resourceType_sm']).to eq ['Aerial photographs']
+    end
+
+    it 'is georeferenced' do
+      expect(doc['gbl_georeferenced_b']).to be true
+    end
+  end
+
   context 'with a georeferenced scanned map' do
     let(:druid) { 'bb013fz9675' }
 
@@ -201,7 +217,7 @@ RSpec.describe CocinaToSolrMapper do
     end
   end
 
-  context 'with an index map' do
+  context 'with a polygon index of maps' do
     let(:druid) { 'bc576pk4911' }
 
     it 'has a resource class of Maps' do
@@ -214,6 +230,26 @@ RSpec.describe CocinaToSolrMapper do
 
     it 'has an index map reference' do
       expect(references['https://openindexmaps.org']).to eq 'https://stacks.stanford.edu/file/druid:bc576pk4911/index_map.geojson'
+    end
+
+    it 'does not also have a GeoJSON reference' do
+      expect(references['http://geojson.org/geojson-spec.html']).to be_nil
+    end
+  end
+
+  context 'with a point index of aerial photos' do
+    let(:druid) { 'hz578xh4937' }
+
+    it 'has a resource class of Imagery' do
+      expect(doc['gbl_resourceClass_sm']).to eq ['Imagery']
+    end
+
+    it 'has a resource type of Index maps and Aerial photographs' do
+      expect(doc['gbl_resourceType_sm']).to eq ['Index maps', 'Aerial photographs']
+    end
+
+    it 'has an index map reference' do
+      expect(references['https://openindexmaps.org']).to eq 'https://stacks.stanford.edu/file/druid:hz578xh4937/index_map.geojson'
     end
 
     it 'does not also have a GeoJSON reference' do
