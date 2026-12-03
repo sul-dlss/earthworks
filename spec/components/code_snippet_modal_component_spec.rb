@@ -68,19 +68,20 @@ RSpec.describe CodeSnippetModalComponent, type: :component do
     let(:document) do
       SolrDocument.new(document_attributes.merge(
                          locn_geometry: 'POLYGON((-114.5193219 41.4880499, -113.976638 41.4880499, ' \
-                                        '-113.976638 42.0119782, -114.5193219 42.0119782, -114.5193219 41.4880499))'
+                                        '-113.976638 42.0119782, -114.5193219 42.0119782, -114.5193219 41.4880499))',
+                         dcat_bbox: 'ENVELOPE(-114.5193219,-113.976638,42.0119782,41.4880499)'
                        ))
     end
 
-    it 'correctly substitutes bounding box values' do
+    it 'substitutes bounding box values from dcat_bbox' do
       expect(rendered).to have_text('[41.4880499, -114.5193219], [42.0119782, -113.976638]')
     end
   end
 
-  describe 'Record with unparseable geometry' do
+  describe 'Record without dcat_bbox' do
     let(:resource_type) { ['Raster data'] }
     let(:references) { '{}' }
-    let(:document) { SolrDocument.new(document_attributes.merge(locn_geometry: 'NOT A GEOMETRY')) }
+    let(:document) { SolrDocument.new(document_attributes.except(:dcat_bbox)) }
 
     it 'substitutes placeholder values' do
       expect(rendered).to have_text('[Insert bounding box min X value]')

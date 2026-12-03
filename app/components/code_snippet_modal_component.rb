@@ -1,6 +1,9 @@
 # frozen_string_literal: true
 
 class CodeSnippetModalComponent < ViewComponent::Base
+  # dcat_bbox format, ENVELOPE(minX, maxX, maxY, minY)
+  ENVELOPE = /\AENVELOPE\(\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*\)\z/
+
   def initialize(document)
     @document = document
     @raster_data_type = raster_data?
@@ -55,13 +58,15 @@ class CodeSnippetModalComponent < ViewComponent::Base
     sub_content.gsub('<<MAX_Y>>', max_y)
   end
 
+  # Read from dcat_bbox, which is always an ENVELOPE, rather than locn_geometry, which may be any WKT geometry.
   # @return [Array<String>, nil] the bounding box as [min_x, min_y, max_x, max_y], or nil if unavailable
   def bounding_box
-    return if @document.geom_field.blank? || @document.geometry.geom.blank?
+    match = ENVELOPE.match(@document['dcat_bbox'].to_s.strip)
+    return unless match
 
-    # Handles both WKT (e.g. POLYGON) and ENVELOPE geometries; returns "w, s, e, n" on success
-    bbox_array = @document.geometry.bounding_box.split(',').map(&:strip)
-    bbox_array if bbox_array.length == 4 && bbox_array.all? { |value| Float(value, exception: false) }
+    # ENVELOPE is ordered (minX, maxX, maxY, minY)
+    min_x, max_x, max_y, min_y = match.captures
+    [min_x, min_y, max_x, max_y]
   end
 
   def layer_id
