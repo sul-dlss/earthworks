@@ -58,7 +58,33 @@ RSpec.describe CodeSnippetModalComponent, type: :component do
     end
 
     it 'correctly substitutes bounding box values' do
-      expect(rendered).to have_text('[3.416667, 172.666667], [-1.975, 176.05]')
+      expect(rendered).to have_text('[-1.975, 172.666667], [3.416667, 176.05]')
+    end
+  end
+
+  describe 'Record with WKT polygon geometry' do
+    let(:resource_type) { ['Raster data'] }
+    let(:references) { '{}' }
+    let(:document) do
+      SolrDocument.new(document_attributes.merge(
+                         locn_geometry: 'POLYGON((-114.5193219 41.4880499, -113.976638 41.4880499, ' \
+                                        '-113.976638 42.0119782, -114.5193219 42.0119782, -114.5193219 41.4880499))'
+                       ))
+    end
+
+    it 'correctly substitutes bounding box values' do
+      expect(rendered).to have_text('[41.4880499, -114.5193219], [42.0119782, -113.976638]')
+    end
+  end
+
+  describe 'Record with unparseable geometry' do
+    let(:resource_type) { ['Raster data'] }
+    let(:references) { '{}' }
+    let(:document) { SolrDocument.new(document_attributes.merge(locn_geometry: 'NOT A GEOMETRY')) }
+
+    it 'substitutes placeholder values' do
+      expect(rendered).to have_text('[Insert bounding box min X value]')
+      expect(rendered).to have_no_text('<<MIN_X>>')
     end
   end
 

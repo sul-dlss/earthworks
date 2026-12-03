@@ -44,30 +44,24 @@ class CodeSnippetModalComponent < ViewComponent::Base
     sub_content = sub_content.gsub('<<GEOSERVER_WFS>>',
                                    substitute_webservice_value(@document.references.wfs, '[Insert WFS endpoint]'))
 
-    # Replace Bounding box information
-    if @document.geom_field.blank? || @document.geometry.geom.blank?
-      # If geometry information is not available, subsitute the coordinates with placeholder text
-      sub_content = sub_content.gsub('<<MIN_X>>', '[Insert bounding box min X value]')
-      sub_content = sub_content.gsub('<<MIN_Y>>', '[Insert bounding box min Y value]')
-      sub_content = sub_content.gsub('<<MAX_X>>', '[Insert bounding box max X value]')
-      sub_content = sub_content.gsub('<<MAX_Y>>', '[Insert bounding box max Y value]')
-    else
-      geometry = @document.geometry.geom
-      bbox_array = geometry.split('ENVELOPE(')[1].split(')')[0].split(',').map(&:strip)
+    # Replace Bounding box information, or placeholder text if geometry information is not available
+    min_x, min_y, max_x, max_y = bounding_box || ['[Insert bounding box min X value]',
+                                                  '[Insert bounding box min Y value]',
+                                                  '[Insert bounding box max X value]',
+                                                  '[Insert bounding box max Y value]']
+    sub_content = sub_content.gsub('<<MIN_X>>', min_x)
+    sub_content = sub_content.gsub('<<MIN_Y>>', min_y)
+    sub_content = sub_content.gsub('<<MAX_X>>', max_x)
+    sub_content.gsub('<<MAX_Y>>', max_y)
+  end
 
-      if bbox_array.length == 4
-        min_x = bbox_array[0]
-        max_x = bbox_array[1]
-        min_y = bbox_array[2]
-        max_y = bbox_array[3]
+  # @return [Array<String>, nil] the bounding box as [min_x, min_y, max_x, max_y], or nil if unavailable
+  def bounding_box
+    return if @document.geom_field.blank? || @document.geometry.geom.blank?
 
-        sub_content = sub_content.gsub('<<MIN_X>>', min_x)
-        sub_content = sub_content.gsub('<<MIN_Y>>', min_y)
-        sub_content = sub_content.gsub('<<MAX_X>>', max_x)
-        sub_content = sub_content.gsub('<<MAX_Y>>', max_y)
-      end
-    end
-    sub_content
+    # Handles both WKT (e.g. POLYGON) and ENVELOPE geometries; returns "w, s, e, n" on success
+    bbox_array = @document.geometry.bounding_box.split(',').map(&:strip)
+    bbox_array if bbox_array.length == 4 && bbox_array.all? { |value| Float(value, exception: false) }
   end
 
   def layer_id
