@@ -7,6 +7,7 @@ class SolrDocument
   attribute :rights, :array, :dct_rights_sm
   attribute :rights_holder, :array, :dct_rightsHolder_sm
   attribute :license_uris, :array, :dct_license_sm
+  attribute :dcat_bbox, :string, :dcat_bbox
 
   def dataset?
     fetch(Geoblacklight.configuration.fields.resource_class, []).include?('Datasets')
