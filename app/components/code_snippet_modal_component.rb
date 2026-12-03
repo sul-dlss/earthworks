@@ -2,7 +2,7 @@
 
 class CodeSnippetModalComponent < ViewComponent::Base
   # dcat_bbox format, ENVELOPE(minX, maxX, maxY, minY)
-  ENVELOPE = /\AENVELOPE\(\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*\)\z/
+  ENVELOPE = /\A\s*ENVELOPE\(\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*,\s*([-+.\deE]+)\s*\)\s*\z/
 
   def initialize(document)
     @document = document
@@ -61,7 +61,7 @@ class CodeSnippetModalComponent < ViewComponent::Base
   # Read from dcat_bbox, which is always an ENVELOPE, rather than locn_geometry, which may be any WKT geometry.
   # @return [Array<String>, nil] the bounding box as [min_x, min_y, max_x, max_y], or nil if unavailable
   def bounding_box
-    match = ENVELOPE.match(@document.dcat_bbox.to_s.strip)
+    match = ENVELOPE.match(@document.dcat_bbox)
     return unless match
 
     # ENVELOPE is ordered (minX, maxX, maxY, minY)
