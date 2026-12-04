@@ -4,7 +4,12 @@ RSpec.describe CocinaToSolrMapper do
   subject(:doc) { described_class.map(record) }
 
   let(:record) { CocinaDisplay::CocinaRecord.from_json(File.read("spec/fixtures/cocina_documents/#{druid}.json")) }
+  let(:meta_record) { instance_double(CocinaDisplay::MetaRecord, released_to_searchworks?: released_to_searchworks) }
+  let(:released_to_searchworks) { true }
+
   let(:references) { JSON.parse(doc['dct_references_s']) }
+
+  before { allow(CocinaDisplay::MetaRecord).to receive(:fetch).and_return(meta_record) }
 
   context 'with a stanford-only polygon shapefile' do
     let(:druid) { 'bb099zb1450' }
@@ -225,6 +230,15 @@ RSpec.describe CocinaToSolrMapper do
 
     it 'maps the access as public' do
       expect(doc['dct_accessRights_s']).to eq 'Public'
+    end
+  end
+
+  context 'when not released to SearchWorks' do
+    let(:druid) { 'bb099zb1450' }
+    let(:released_to_searchworks) { false }
+
+    it 'does not map a SearchWorks link' do
+      expect(references['https://schema.org/relatedLink']).to be_nil
     end
   end
 end

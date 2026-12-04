@@ -112,7 +112,7 @@ class CocinaToSolrMapper
     refs['https://oembed.com'] = record.oembed_url(params: { hide_title: true })
     refs['http://iiif.io/api/presentation#manifest'] = record.iiif_manifest_url if iiif_viewable?
     refs['http://schema.org/thumbnailUrl'] = record.thumbnail_url
-    refs['https://schema.org/relatedLink'] = record.searchworks_url
+    refs['https://schema.org/relatedLink'] = record.searchworks_url if record.released_to_searchworks?
 
     # Files
     add_file_reference(refs, 'https://openindexmaps.org', filename: /index_map\.(json|geojson)/)
