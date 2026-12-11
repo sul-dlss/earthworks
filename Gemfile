@@ -81,7 +81,7 @@ gem 'jwt'
 gem "rack-cors", "~> 3.0"
 gem "bot_challenge_page", "~> 1.0"
 gem "racecar", "~> 2.12"
-gem "cocina_display", "~> 2"
+gem "cocina_display", "~> 3"
 gem "dor-event-client", "~> 1.2"
 gem "global_alerts"
 

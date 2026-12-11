@@ -54,7 +54,7 @@ class CocinaToSolrMapper
     @doc['dct_rights_sm'] = record.use_and_reproduction
     @doc['dct_rightsHolder_sm'] = record.copyright
     @doc['dct_license_sm'] = record.license
-    @doc['dct_accessRights_s'] = record.world_access? ? 'Public' : 'Restricted'
+    @doc['dct_accessRights_s'] = record.access.world_access? ? 'Public' : 'Restricted'
     @doc['gbl_mdModified_dt'] = record.modified_time.strftime('%Y-%m-%dT%H:%M:%SZ')
     @doc['gbl_mdVersion_s'] = 'Aardvark'
     @doc['dct_references_s'] = map_references.to_json
