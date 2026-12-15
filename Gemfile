@@ -31,6 +31,7 @@ group :development do
 end
 
 group :development, :test do
+  gem 'herb', '~> 0.10'
   gem 'rspec-rails'
   gem 'capybara'
   gem 'debug'

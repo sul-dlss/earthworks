@@ -19,4 +19,8 @@ class GlobalAlertComponent < ViewComponent::Base
   def dismiss_type
     @alert.try(:dismiss)
   end
+
+  def alert_html
+    @alert.html.html_safe # rubocop:disable Rails/OutputSafety
+  end
 end

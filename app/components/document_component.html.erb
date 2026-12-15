@@ -14,7 +14,7 @@
     <% else %>
       <% if @document.stanford? %>
         <% content_for :head do %>
-          <link rel="canonical" href="<%= "#{Settings.host_url}#{solr_document_path(@document.id)}" %>">
+          <link rel="canonical" href="<%= Settings.host_url %><%= solr_document_path(@document.id) %>">
         <% end %>
       <% end %>
       <div class="document-main-section">
