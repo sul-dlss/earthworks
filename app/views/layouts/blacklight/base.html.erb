@@ -2,13 +2,13 @@
 
 <%= content_tag :html, class: 'no-js', **html_tag_attributes do %>
 <head>
-  <meta charset="utf-8" />
-  <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
 
   <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
   <meta name="google-site-verification" content="<%= Settings.google_site_verification %>">
   <meta name="msvalidate.01" content="<%= Settings.bing_site_verification %>">
-  
+
   <!-- Google tag (gtag.js) -->
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-ZL7MQNBFW9"></script>
   <script>
@@ -50,9 +50,9 @@
   <%= render blacklight_config.skip_link_component.new do %>
     <%= content_for(:skip_links) %>
   <% end %>
-  
+
   <%= render GlobalAlertComponent.new(Settings.local_alert || GlobalAlerts::Alert.active) if Settings.global_alert %>
-  
+
   <%= render blacklight_config.header_component.new(blacklight_config: blacklight_config) do |c| %>
     <%= c.with_top_bar(component: TopNavbarComponent) %>
   <% end %>

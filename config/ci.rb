@@ -4,6 +4,8 @@ CI.run do
   step 'Setup', 'bin/setup --skip-server'
 
   step 'Style: Ruby', 'bin/rubocop'
+  step 'Style: Herb', 'bundle exec herb analyze app'
+  step 'Style: Herb Linter', 'bundle exec herb lint app'
 
   step 'Security: Importmap vulnerability audit', 'bin/importmap audit'
   step 'Tests: Rails', 'bin/rake ci'
