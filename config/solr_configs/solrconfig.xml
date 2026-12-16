@@ -118,12 +118,9 @@
         dct_spatial_tmi^5
         dct_temporal_tmi^5
         dct_title_ti^6
-        dct_accessRights_ti^7
-        dct_provider_ti^8
         gbl_resourceClass_tmi^9
         gbl_resourceType_tmi^9
-        layer_slug_ti^10
-        dct_identifier_tmi^10
+        id^10
       </str>
       <str name="pf"><!-- phrase boost within result set -->
         text^1
@@ -135,12 +132,8 @@
         dct_spatial_tmi^5
         dct_temporal_tmi^5
         dct_title_ti^6
-        dct_accessRights_ti^7
-        dct_provider_ti^8
         gbl_resourceClass_tmi^9
         gbl_resourceType_tmi^9
-        layer_slug_ti^10
-        dct_identifier_tmi^10
       </str>
       <bool name="facet">true</bool>
       <int name="facet.mincount">1</int>
